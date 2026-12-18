@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zohaib Ahmed – Full Stack Laravel and AI developer</title>
+<meta name="claude:search" content="Portfolio website of Zohaib Ahmed, a full stack Laravel developer with 4+ years of experience in REST APIs, payment gateway integration and Booking.com and flight API integration, now adding AI agent workflows. One page with services, projects, work history, skills, education and contact links. Similar to a freelance developer portfolio.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&display=swap">
+<style>
+:root{--bg:#f5f4fc;--surface:#ffffff;--ink:#1a1745;--muted:#515078;--line:#dedcf0;--accent:#4f46e5;--accent-ink:#ffffff;--node:#ebeafc;--teal:#0d9488;--teal-bg:#e2f6f3;--glow:rgba(79,70,229,.30);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e0c24;--surface:#181538;--ink:#f1f0ff;--muted:#b4b2d6;--line:#2c2860;--accent:#9a9bff;--accent-ink:#0e0c24;--node:#221f4d;--teal:#2dd4bf;--teal-bg:#12313a;--glow:rgba(154,155,255,.35)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e0c24;--surface:#181538;--ink:#f1f0ff;--muted:#b4b2d6;--line:#2c2860;--accent:#9a9bff;--accent-ink:#0e0c24;--node:#221f4d;--teal:#2dd4bf;--teal-bg:#12313a;--glow:rgba(154,155,255,.35)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;gap:16px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:19px;text-decoration:none}
+nav{display:flex;gap:22px;font-size:16px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted);transition:color .2s}
+nav a:hover{color:var(--ink)}
+.hero{background:radial-gradient(60% 80% at 85% 20%,var(--node),transparent 70%);display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:64px 0 80px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.05;margin:0 0 22px;letter-spacing:-.02em}
+.lead{color:var(--muted);font-size:19px;max-width:34em;margin:0 0 18px}
+.facts{color:var(--muted);font-size:16px;margin:0 0 30px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--accent);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px var(--glow)}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn.alt{color:var(--ink);border-color:var(--line)}
+.flow{display:flex;flex-direction:column}
+.node{background:var(--surface);box-shadow:0 6px 18px var(--glow);border:1px solid var(--line);border-radius:14px;padding:18px 22px;opacity:0;transform:translateY(14px);animation:rise .6s ease forwards}
+.node:nth-child(1){animation-delay:.2s}.node:nth-child(3){animation-delay:.9s}.node:nth-child(5){animation-delay:1.6s;animation-name:rise,glow;animation-duration:.6s,2.4s;animation-delay:1.6s,2.3s;animation-iteration-count:1,infinite}
+.node b{display:block;font-size:18px}.node span{color:var(--muted);font-size:15px}
+.link{width:2px;height:30px;background:var(--line);margin:0 auto;position:relative;overflow:hidden;opacity:0;animation:fade .4s ease forwards}
+.link:nth-child(2){animation-delay:.6s}.link:nth-child(4){animation-delay:1.3s}
+.link::after{content:"";position:absolute;left:0;top:-12px;width:2px;height:12px;background:var(--accent);animation:travel 1.8s linear infinite}
+.link:nth-child(4)::after{animation-delay:.9s}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes fade{to{opacity:1}}
+@keyframes travel{to{top:30px}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 transparent}50%{box-shadow:0 0 24px 2px var(--glow)}}
+h2{font-size:clamp(28px,4vw,38px);margin:0 0 12px;letter-spacing:-.01em}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.sub{color:var(--muted);margin:0 0 32px;max-width:42em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 12px 28px var(--glow)}
+.card h3{margin:0 0 8px;font-size:21px}.card p{margin:0;color:var(--muted);font-size:16px}
+.tag{display:inline-block;font-size:14px;color:var(--accent);margin-bottom:10px;font-weight:700}
+.ai .card{border-top:4px solid var(--teal)}.ai .tag{color:var(--teal)}.ai-note{background:var(--teal-bg);border:1px solid var(--teal);border-radius:14px;padding:18px 22px;color:var(--ink);font-size:16px;margin-top:24px}
+.chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 0;padding:0;list-style:none}.chain li{background:var(--teal-bg);color:var(--ink);border-radius:8px;padding:4px 12px;font-size:14px;font-weight:700}.chain li+li::before{content:"\2192";margin-right:8px;color:var(--teal)}
+.tl{list-style:none;margin:0;padding:0 0 0 28px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 34px}
+.tl li::before{content:"";position:absolute;left:-37px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px var(--bg)}
+.tl h3{margin:0;font-size:21px}.tl .when{color:var(--accent);font-size:15px;font-weight:700;margin:2px 0 8px}
+.tl ul{margin:0;padding-left:18px;color:var(--muted);font-size:16px}.tl li li{padding:0 0 4px}.tl li li::before{display:none}
+.skillgroup{margin-bottom:22px}.skillgroup h3{font-size:18px;margin:0 0 10px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.skills li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 17px;font-size:16px;transition:transform .2s,border-color .2s}
+.skills li:hover{transform:translateY(-2px);border-color:var(--accent)}
+.contact{text-align:center}.contact .sub{margin-left:auto;margin-right:auto}
+.clist{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.small{color:var(--muted);font-size:15px;margin-top:20px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:15px;text-align:center}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-bottom:56px}nav{gap:14px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.node,.link{opacity:1;transform:none}.js .rv{opacity:1;transform:none}}
+
+body{overflow-x:hidden}
+#bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--teal));z-index:20}
+header.top{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px)}
+.btn.main{background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;border-color:transparent}
+.hero{position:relative;isolation:isolate;padding:72px 0 56px;margin-top:0}
+.hero::before{content:"";position:absolute;inset:0 -50vw;z-index:-1;background:radial-gradient(50% 70% at 85% 0%,rgba(124,58,237,.45),transparent 70%),radial-gradient(40% 60% at 5% 100%,rgba(13,148,136,.30),transparent 70%),#0f1536}
+.hero h1{color:#fff}.hero .lead{color:#c9cdee}.hero .facts{color:#9fa6d6}
+.hero .btn.alt{color:#fff;border-color:rgba(255,255,255,.35)}
+.hero .node{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);box-shadow:none;backdrop-filter:blur(6px)}
+.hero .node b{color:#fff}.hero .node span{color:#aeb5e3}
+.hero .link{background:rgba(255,255,255,.2)}.hero .link::after{background:#5eead4}
+.stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;margin-top:40px;padding-top:28px;border-top:1px solid rgba(255,255,255,.18)}
+.stats b{display:block;font-size:38px;line-height:1.1;color:#fff}.stats span{color:#aeb5e3;font-size:15px}
+.hero h1,.hero .lead,.hero .facts,.hero .btns{opacity:0;transform:translateY(18px);animation:rise .7s ease forwards}
+.hero .lead{animation-delay:.12s}.hero .facts{animation-delay:.24s}.hero .btns{animation-delay:.36s}
+.card{box-shadow:0 2px 10px rgba(26,23,69,.05)}
+section{padding:72px 0}
+@media (prefers-reduced-motion:reduce){.hero h1,.hero .lead,.hero .facts,.hero .btns{opacity:1;transform:none}}
+#services .grid,#ai .grid{grid-template-columns:repeat(2,1fr)}
+#projects .grid{grid-template-columns:repeat(3,1fr)}#projects .card:last-child{grid-column:1/-1}
+@media (max-width:900px){#projects .grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){#services .grid,#ai .grid,#projects .grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">Zohaib Ahmed</a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#ai">AI automation</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</div></header>
+<div class="wrap">
+<main id="top">
+<div class="hero">
+  <div>
+    <h1>Laravel back ends, payments and AI workflows</h1>
+    <p class="lead">I’m Zohaib Ahmed, a full stack Laravel developer with 4 years of professional experience. I build secure web applications and REST APIs, connect payment gateways and travel APIs, and I’m now adding AI agent workflows to my work.</p>
+    <p class="facts">Based in Rawalpindi, Pakistan. Working remotely with clients in the UK and Morocco.</p>
+    <div class="btns"><a class="btn main" href="#contact">Start a project</a><a class="btn alt" href="#projects">See my projects</a></div>
+  </div>
+  <div class="flow" role="img" aria-label="Example automation: a request arrives, AI reads it, your tools update">
+    <div class="node"><b>A request arrives</b><span>Booking, payment or enquiry</span></div>
+    <div class="link"></div>
+    <div class="node"><b>Your API processes it</b><span>Validated, secured and logged</span></div>
+    <div class="link"></div>
+    <div class="node"><b>Everything stays in sync</b><span>Wallet, database and customer</span></div>
+  </div>
+  <div class="stats" aria-label="Key facts">
+    <div><b><span data-n="4" style="font-size:inherit;color:inherit">4</span>+</b><span>years of professional experience</span></div>
+    <div><b data-n="4">4</b><span>payment gateways integrated</span></div>
+    <div><b data-n="5">5</b><span>companies and clients</span></div>
+    <div><b data-n="3">3</b><span>languages spoken</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <h2 class="rv">What I build</h2>
+  <p class="sub rv">Services based on the work I do every day.</p>
+  <div class="grid">
+    <div class="card rv"><h3>Laravel web applications</h3><p>Dashboards, portals and management systems with clean, maintainable code.</p></div>
+    <div class="card rv"><h3>REST APIs</h3><p>Authentication, bookings, payments and wallets, with validation and authorization built in.</p></div>
+    <div class="card rv"><h3>Payment and third-party integration</h3><p>Stripe, Paystack, Flutterwave, Korapay and Booking.com, including webhooks and failure handling.</p></div>
+    <div class="card rv"><h3>AI agent workflows</h3><p>AI-powered automation and chatbots added alongside your Laravel application.</p></div>
+  </div>
+</section>
+
+<section id="ai" class="ai">
+  <h2 class="rv">AI automation</h2>
+  <p class="sub rv">I add AI to the Laravel systems I build, so routine work like replying, sorting and reporting happens on its own. I use n8n, Make or Zapier for simple jobs and code for custom ones.</p>
+  <div class="grid">
+<div class="card rv"><span class="tag">Leads</span><h3>Lead capture workflow</h3><p>New enquiries are checked, saved to a sheet or CRM and sent to you as an alert.</p><ul class="chain"><li>Form</li><li>AI check</li><li>Sheet</li><li>Alert</li></ul></div><div class="card rv"><span class="tag">Email</span><h3>AI email replies</h3><p>Incoming emails are sorted and a draft reply is prepared for you to approve.</p><ul class="chain"><li>Email</li><li>AI draft</li><li>Your review</li></ul></div><div class="card rv"><span class="tag">Chatbot</span><h3>Customer FAQ chatbot</h3><p>A chatbot answers common questions from your business information and collects visitor details.</p><ul class="chain"><li>Question</li><li>AI answer</li><li>Lead saved</li></ul></div><div class="card rv"><span class="tag">Reports</span><h3>Automatic reports</h3><p>Daily or weekly summaries built from your app data and sent to your inbox.</p><ul class="chain"><li>Database</li><li>AI summary</li><li>Email</li></ul></div>  </div>
+  <p class="ai-note rv">I’m building out my AI automation work now. Ask me for a working demo of any workflow above before you hire me.</p>
+</section>
+
+<section id="projects">
+  <h2 class="rv">Projects</h2>
+  <p class="sub rv">A selection of systems I have built or maintained.</p>
+  <div class="grid">
+    <div class="card rv"><span class="tag">Flight booking API</span><h3>Steppapay</h3><p>Laravel REST API for a Flutter app, with flight search, booking, tracking and delay information through Flyway APIs, plus wallet and transaction management.</p></div>
+    <div class="card rv"><span class="tag">Payments</span><h3>Multi-gateway payments</h3><p>Stripe, Flutterwave and Korapay integration with verification, webhooks and failure handling.</p></div>
+    <div class="card rv"><span class="tag">Billing</span><h3>TRUCARE billing system</h3><p>Billing logic, payment processing and backend features, with ongoing fixes and enhancements on live projects.</p></div>
+    <div class="card rv"><span class="tag">Booking API</span><h3>Jony Travel platform</h3><p>Travel management platform with Booking.com API integration for hotel search, availability and booking, plus faster queries and API performance.</p></div>
+    <div class="card rv"><span class="tag">E-learning</span><h3>Tutor Golf</h3><p>E-learning and video coaching platform, part of the Golf Recruitment and Golf Management products.</p></div>
+    <div class="card rv"><span class="tag">Management system</span><h3>MDProspect Management System</h3><p>Laravel management system with continued bug fixing, enhancements and maintenance.</p></div>
+    <div class="card rv"><span class="tag">Backend</span><h3>Ride-hailing, SaaS and enterprise</h3><p>Scalable backends and RESTful APIs for ride-hailing platforms, SaaS applications and enterprise systems.</p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2 class="rv">Experience</h2>
+  <p class="sub rv">Four years of professional work in Laravel development.</p>
+  <ol class="tl">
+    <li class="rv"><h3>Full Stack Engineer, Steppapay</h3><div class="when">Jan 2026 to present. Part-time, remote, United Kingdom</div><ul><li>Built the Laravel REST API for a Flutter mobile app with flight search, booking and tracking.</li><li>Integrated Stripe, Flutterwave and Korapay with wallets, webhooks and verification.</li><li>Designed MySQL schemas with migrations and Eloquent.</li></ul></li>
+    <li class="rv"><h3>Full-Stack Laravel Developer, DBQP Pvt Limited</h3><div class="when">Sept 2025 to March 2026. Rawalpindi, on-site</div><ul><li>Developed Golf Recruitment and Golf Management products, including Tutor Golf.</li><li>Led database optimization and third-party integrations.</li><li>Used ChatGPT and Claude AI to speed up development, debugging and code review.</li></ul></li>
+    <li class="rv"><h3>Full-Stack Laravel Developer, Aiwatech Pvt Limited</h3><div class="when">Oct 2024 to Sept 2025. Islamabad</div><ul><li>Worked on TRUCARE and the MDProspect Management System.</li><li>Built and maintained the TRUCARE billing system.</li></ul></li>
+    <li class="rv"><h3>Full Stack Engineer (Freelance), Jony Travel</h3><div class="when">Sep 2023 to Oct 2025. Morocco, remote</div><ul><li>Integrated Booking.com APIs for hotel search, availability and booking.</li><li>Improved backend logic, database queries and API performance.</li></ul></li>
+    <li class="rv"><h3>Laravel Backend Developer, Alright Tech Private Limited</h3><div class="when">Aug 2022 to Sep 2024</div><ul><li>Delivered backends for ride-hailing platforms, SaaS applications and enterprise systems.</li><li>Optimized performance and database design in agile teams.</li></ul></li>
+  </ol>
+</section>
+
+<section id="skills">
+  <h2 class="rv">Skills</h2>
+  <div class="skillgroup rv"><h3>Back end</h3><ul class="skills"><li>Laravel</li><li>PHP</li><li>CodeIgniter</li><li>REST APIs</li><li>MySQL</li><li>Database design and optimization</li><li>Backend architecture</li></ul></div>
+  <div class="skillgroup rv"><h3>Front end</h3><ul class="skills"><li>Vue.js</li><li>Inertia.js</li><li>JavaScript</li><li>jQuery</li><li>HTML</li><li>CSS</li></ul></div>
+  <div class="skillgroup rv"><h3>Integrations</h3><ul class="skills"><li>Stripe</li><li>Paystack</li><li>Flutterwave</li><li>Korapay</li><li>Booking.com API</li><li>Third-party APIs</li></ul></div>
+  <div class="skillgroup rv"><h3>AI and tools</h3><ul class="skills"><li>Agentic AI</li><li>ChatGPT</li><li>Claude AI</li><li>Git</li></ul></div>
+  <p class="small rv">Education: BS Software Engineering, PMAS-Arid Agriculture University, Rawalpindi (2020 to 2024). Languages: English, Urdu and Pashto.</p>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="rv">Have a project in mind?</h2>
+  <p class="sub rv">Tell me what you want to build or automate, and I’ll reply with the simplest reliable way to do it.</p>
+  <div class="clist rv">
+    <a class="btn main" href="https://www.fiverr.com/users/zohaibahmed82/" target="_blank" rel="noopener">Hire me on Fiverr</a>
+    <a class="btn alt" href="https://wa.me/923145731069" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn alt" href="mailto:zohaibahmed.dev@gmail.com">Email</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/zohaib-ahmed-a76373220/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <p class="small rv">zohaibahmed.dev@gmail.com, 0314-5731069 (also on WhatsApp)</p>
+</section>
+</main>
+<footer>© Zohaib Ahmed. Full stack Laravel and AI developer.</footer>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('bar');
+  function pr(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?h.scrollTop/m*100:0)+'%';}
+  window.addEventListener('scroll',pr,{passive:true});pr();
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!rm){document.querySelectorAll('.stats b[data-n]').forEach(function(el){
+    var n=+el.getAttribute('data-n'),t0=null;
+    function f(t){if(!t0)t0=t;var k=Math.min((t-t0)/1200,1);el.textContent=Math.round(n*k);if(k<1)requestAnimationFrame(f);}
+    el.textContent='0';setTimeout(function(){requestAnimationFrame(f);},700);
+  });}
+})();
+</script>
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){return;}
+  document.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  els.forEach(function(el){io.observe(el);});
+})();
+</script>
+</body>
+</html>
